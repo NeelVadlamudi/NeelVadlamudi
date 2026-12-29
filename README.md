@@ -1,7 +1,7 @@
 # Neel Vadlamudi
 Data Analyst / Data Scientist · Boston, MA
 
-[Portfolio](https://neelvadlamudi.github.io/neelresume/) · [LinkedIn](https://linkedin.com/in/neel109) · [Email](mailto:v.n.v.bharath@gmail.com)
+[Portfolio]((https://neel-vadlamudi.vercel.app/)) · [LinkedIn](https://linkedin.com/in/neel109) · [Email](mailto:v.n.v.bharath@gmail.com)
 
 I dig into a question until I see what is going on. SQL, Python, dashboards, and clean paths the next person can follow.
 
